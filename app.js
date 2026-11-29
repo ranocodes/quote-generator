@@ -19,6 +19,42 @@ const quotes = [
     text: "The best time to plant a three was 20 years ago. The second best time is now",
     author: "Chinese Proverb",
   },
+  {
+    text: "Don't watch clock; do what it does. keep going.",
+    author: "Sam Levenson",
+  },
+  {
+    text: "Everything you've ever eanted is on the other fear.",
+    author: "George Addair",
+  },
+  {
+    text: "Dream big and dare to fail.",
+    author: "Norman Vaughan",
+  },
+  {
+    text: "Opportunities don't happen, you create them.",
+    author: "Chris Grosser",
+  },
+  {
+    text: "Quality is not an act, it is a habit.",
+    author: "Aristotle",
+  },
+  {
+    text: "Hardships often prepare ordinary people for an extraordinary.",
+    author: "C.S. Lewis",
+  },
+  {
+    text: "fall seven time and standup eight.",
+    author: "Japanese Proverb",
+  },
+  {
+    text: "Act as if ehat you do makes a difference.It does.",
+    author: "William James",
+  },
+  {
+    text: "The only way to do great work is to love what you do.",
+    author: "Steve Jobs",
+  },
 ];
 
 function generateQuote() {
